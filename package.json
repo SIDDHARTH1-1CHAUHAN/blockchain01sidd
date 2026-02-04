@@ -1,0 +1,23 @@
+{
+  "name": "node-blockchain",
+  "version": "1.0.0",
+  "description": "A simple blockchain and cryptocurrency wallet implemented in Node.js and TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/index.js",
+    "dev": "tsc -w",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:phase1": "vitest run src/phase1-wallet",
+    "test:phase2": "vitest run src/phase2-blocks",
+    "test:phase3": "vitest run src/phase3-mining"
+  },
+  "keywords": ["blockchain", "cryptocurrency", "typescript", "nodejs"],
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}
